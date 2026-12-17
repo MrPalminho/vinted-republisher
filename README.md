@@ -23,8 +23,13 @@ Funziona anche su Edge, Brave e altri browser basati su Chrome (`edge://extensio
 
 ## Aggiorna
 
-Scarica il nuovo zip, estrai e sostituisci il contenuto della cartella `vinted-republisher`,
-poi in `chrome://extensions` premi il pulsante di ricarica sull'estensione e aggiorna la scheda di Vinted (F5).
+Dalla versione 1.3.0 l'estensione si aggiorna da sola, con un paio di clic: quando esce una versione nuova,
+il popup mostra **Nuova versione disponibile**. Premilo, poi **Aggiorna ora**; la prima volta scegli la cartella
+`vinted-republisher` e consenti a Chrome di modificarla. Al termine l'estensione si ricarica:
+aggiorna la scheda di Vinted (F5).
+
+A mano: scarica il nuovo zip, estrai e sostituisci il contenuto della cartella `vinted-republisher`,
+poi in `chrome://extensions` premi ricarica sull'estensione.
 
 ## Note
 
