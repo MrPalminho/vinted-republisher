@@ -38,3 +38,7 @@ poi in `chrome://extensions` premi ricarica sull'estensione.
 - I dati restano nel tuo browser e passano solo dai server di Vinted.
 - Estensione indipendente, non affiliata né approvata da Vinted. Usala sui tuoi annunci e a tuo rischio:
   le condizioni di Vinted potrebbero non permettere strumenti automatici.
+
+---
+
+Powered by **Palma Informatica**
